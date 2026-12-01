@@ -1,0 +1,13 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# generated types
+next-env.d.ts
+
+# misc
+.DS_Store
+*.tsbuildinfo
