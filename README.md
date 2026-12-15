@@ -42,8 +42,8 @@ dictionary props and contain no hardcoded text.
 
 ## Before going live — deploy-time TODOs (carried over from the static site)
 
-1. **Login links** point at `http://localhost:3001` (local panel). Change
-   `LOGIN_URL` in `src/lib/site.ts` to the production panel URL.
+1. **Login links** point at `https://shiftly-admin-center.vercel.app` by
+   default via `LOGIN_URL` in `src/lib/site.ts` (override with `NEXT_PUBLIC_LOGIN_URL`).
 2. **App links** ("Get the app") point at `#demo` as placeholders. Replace
    with the real App Store / Google Play listings once published.
 3. **Demo form has no backend.** Submitting only shows a confirmation

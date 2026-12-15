@@ -1,5 +1,5 @@
-// Deploy-time: point this at the production client panel URL before launch.
-// (Carried over from the static site, where the same TODO is marked in the HTML.)
-export const LOGIN_URL = 'http://localhost:3001';
+// Production dashboard / workspace login URL (can be overridden via NEXT_PUBLIC_LOGIN_URL).
+export const LOGIN_URL =
+  process.env.NEXT_PUBLIC_LOGIN_URL || 'https://shiftly-admin-center.vercel.app';
 
 export const BRAND_NAME = 'Shiftly';
