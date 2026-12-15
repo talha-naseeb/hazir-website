@@ -1,7 +1,20 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { notFound } from 'next/navigation';
-import { getDictionary, isLocale, locales } from '@/i18n/get-dictionary';
+import {
+  getDictionary,
+  getPagesDictionary,
+  isLocale,
+  locales,
+} from '@/i18n/get-dictionary';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import SmoothScrollProvider from '@/components/SmoothScrollProvider';
+import Home3DCanvas from '@/components/Home3DCanvas';
 import '../globals.css';
+
+export const viewport: Viewport = {
+  themeColor: '#07162B',
+};
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -18,6 +31,11 @@ export async function generateMetadata({
   return {
     title: dict.meta.title,
     description: dict.meta.description,
+    openGraph: {
+      title: dict.meta.title,
+      description: dict.meta.description,
+      images: ['/brand/shiftly-logo-full.png'],
+    },
   };
 }
 
@@ -30,6 +48,9 @@ export default async function LangLayout({
 }) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
+  const dict = getDictionary(lang);
+  const pages = getPagesDictionary(lang);
+
   return (
     <html lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'} suppressHydrationWarning>
       <head>
@@ -40,7 +61,16 @@ export default async function LangLayout({
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <SmoothScrollProvider>
+          <Header dict={dict} pages={pages} lang={lang} />
+          <main className="site-3d-shell">
+            <Home3DCanvas isRtl={lang === 'ar'} />
+            {children}
+          </main>
+          <Footer dict={dict} pages={pages} lang={lang} />
+        </SmoothScrollProvider>
+      </body>
     </html>
   );
 }

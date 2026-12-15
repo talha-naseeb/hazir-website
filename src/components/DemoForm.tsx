@@ -7,6 +7,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { Dictionary } from '@/i18n/get-dictionary';
+import CustomSelect from '@/components/CustomSelect';
 
 interface DemoFormProps {
   dict: Dictionary;
@@ -14,8 +15,13 @@ interface DemoFormProps {
 
 export default function DemoForm({ dict }: DemoFormProps) {
   const form = dict.demo.form;
+  const [size, setSize] = useState(form.sizeOptions[0] ?? '');
   const [toastVisible, setToastVisible] = useState(false);
   const timer = useRef<number | null>(null);
+
+  useEffect(() => {
+    setSize(form.sizeOptions[0] ?? '');
+  }, [form.sizeOptions]);
 
   useEffect(() => {
     return () => {
@@ -29,6 +35,7 @@ export default function DemoForm({ dict }: DemoFormProps) {
     if (timer.current !== null) window.clearTimeout(timer.current);
     timer.current = window.setTimeout(() => setToastVisible(false), 5000);
     event.currentTarget.reset();
+    setSize(form.sizeOptions[0] ?? '');
   }
 
   return (
@@ -46,14 +53,19 @@ export default function DemoForm({ dict }: DemoFormProps) {
           {form.companyLabel}
           <input type="text" name="company" required autoComplete="organization" placeholder={form.companyPlaceholder} />
         </label>
-        <label>
-          {form.sizeLabel}
-          <select name="size">
-            {form.sizeOptions.map((option) => (
-              <option key={option}>{option}</option>
-            ))}
-          </select>
-        </label>
+        <div className="field-group">
+          <span className="field-label">{form.sizeLabel}</span>
+          <CustomSelect
+            name="size"
+            ariaLabel={form.sizeLabel}
+            value={size}
+            onChange={setSize}
+            options={form.sizeOptions.map((option) => ({
+              value: option,
+              label: option,
+            }))}
+          />
+        </div>
         <label>
           {form.notesLabel}
           <textarea name="notes" rows={3} placeholder={form.notesPlaceholder} />

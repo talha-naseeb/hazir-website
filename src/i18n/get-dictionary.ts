@@ -3,6 +3,14 @@
 
 import { en, type Dictionary } from './dictionaries/en';
 import { ar } from './dictionaries/ar';
+import {
+  pagesEn,
+  featureSlugs,
+  isFeatureSlug,
+  type FeatureSlug,
+  type PagesDictionary,
+} from './pages-en';
+import { pagesAr } from './pages-ar';
 
 export const locales = ['en', 'ar'] as const;
 
@@ -19,9 +27,15 @@ export function otherLocale(lang: Locale): Locale {
 }
 
 const dictionaries: Record<Locale, Dictionary> = { en, ar };
+const pagesDictionaries: Record<Locale, PagesDictionary> = { en: pagesEn, ar: pagesAr };
 
 export function getDictionary(lang: Locale): Dictionary {
   return dictionaries[lang];
 }
 
-export type { Dictionary };
+export function getPagesDictionary(lang: Locale): PagesDictionary {
+  return pagesDictionaries[lang];
+}
+
+export { featureSlugs, isFeatureSlug };
+export type { Dictionary, FeatureSlug, PagesDictionary };

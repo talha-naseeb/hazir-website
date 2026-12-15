@@ -1,10 +1,12 @@
-import type { Dictionary } from '@/i18n/get-dictionary';
+import Link from 'next/link';
+import type { Dictionary, Locale } from '@/i18n/get-dictionary';
 
 interface HeroProps {
   dict: Dictionary;
+  lang: Locale;
 }
 
-export default function Hero({ dict }: HeroProps) {
+export default function Hero({ dict, lang }: HeroProps) {
   const hero = dict.hero;
   return (
     <section className="hero">
@@ -18,12 +20,12 @@ export default function Hero({ dict }: HeroProps) {
           </h1>
           <p className="lede">{hero.lede}</p>
           <div className="hero-cta">
-            <a className="btn btn-gold btn-lg" href="#demo">
+            <Link className="btn btn-gold btn-lg" href={`/${lang}/demo`}>
               {hero.ctaDemo}
-            </a>
-            <a className="btn btn-ghost btn-lg" href="#features">
+            </Link>
+            <Link className="btn btn-ghost btn-lg" href={`/${lang}/features`}>
               {hero.ctaFeatures}
-            </a>
+            </Link>
           </div>
           <div className="hero-points">
             {hero.points.map((point) => (

@@ -1,10 +1,12 @@
-import type { Dictionary } from '@/i18n/get-dictionary';
+import Link from 'next/link';
+import type { Dictionary, Locale } from '@/i18n/get-dictionary';
 
 interface PricingProps {
   dict: Dictionary;
+  lang: Locale;
 }
 
-export default function Pricing({ dict }: PricingProps) {
+export default function Pricing({ dict, lang }: PricingProps) {
   const pricing = dict.pricing;
   return (
     <section className="section white" id="pricing">
@@ -23,9 +25,9 @@ export default function Pricing({ dict }: PricingProps) {
                   <li key={feature}>{feature}</li>
                 ))}
               </ul>
-              <a className="btn btn-primary" href="#demo">
+              <Link className="btn btn-primary" href={`/${lang}/demo`}>
                 {plan.cta}
-              </a>
+              </Link>
             </article>
           ))}
         </div>

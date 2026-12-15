@@ -1,31 +1,71 @@
-import type { Dictionary, Locale } from '@/i18n/get-dictionary';
+import Link from 'next/link';
+import type { Dictionary, Locale, PagesDictionary } from '@/i18n/get-dictionary';
 import { otherLocale } from '@/i18n/get-dictionary';
 import { BRAND_NAME, LOGIN_URL } from '@/lib/site';
 
 interface FooterProps {
   dict: Dictionary;
+  pages: PagesDictionary;
   lang: Locale;
 }
 
-export default function Footer({ dict, lang }: FooterProps) {
+export default function Footer({ dict, pages, lang }: FooterProps) {
   const other = otherLocale(lang);
+  const f = pages.footer;
+
   return (
     <footer className="site-footer">
       <div className="wrap">
-        <a className="logo" href={`/${lang}`}>
-          <span className="logo-mark">S</span>
-          {BRAND_NAME}
-        </a>
-        <nav className="footer-links" aria-label={dict.footer.ariaLabel}>
-          <a href="#features">{dict.footer.features}</a>
-          <a href="#pricing">{dict.footer.pricing}</a>
-          <a href="#demo">{dict.footer.demo}</a>
-          <a href={`/${other}`} hrefLang={other}>
-            {dict.footer.langLabel}
-          </a>
-          <a href={LOGIN_URL}>{dict.footer.clientLogin}</a>
-          <a href="#demo">{dict.footer.getApp}</a>
-        </nav>
+        <div className="footer-grid">
+          <div className="footer-brand">
+            <Link className="logo" href={`/${lang}`}>
+              <img
+                src="/brand/shiftly-icon.png"
+                alt=""
+                width={36}
+                height={36}
+                className="logo-img"
+              />
+              {BRAND_NAME}
+            </Link>
+            <p className="footer-tagline">{f.tagline}</p>
+            <div className="footer-meta-links">
+              <Link href={`/${other}`} hrefLang={other}>
+                {dict.footer.langLabel}
+              </Link>
+              <span>·</span>
+              <a href={LOGIN_URL}>{dict.footer.clientLogin}</a>
+            </div>
+          </div>
+
+          <div className="footer-col">
+            <h4>{f.cols.product}</h4>
+            <Link href={`/${lang}/features`}>{f.links.overview}</Link>
+            <Link href={`/${lang}/features/attendance`}>{f.links.attendance}</Link>
+            <Link href={`/${lang}/features/leave`}>{f.links.leave}</Link>
+            <Link href={`/${lang}/features/payroll`}>{f.links.payroll}</Link>
+            <Link href={`/${lang}/features/documents`}>{f.links.documents}</Link>
+            <Link href={`/${lang}/features/ai-copilot`}>{f.links.aiCopilot}</Link>
+          </div>
+
+          <div className="footer-col">
+            <h4>{f.cols.solutions}</h4>
+            <Link href={`/${lang}/solutions`}>{f.links.solutions}</Link>
+            <Link href={`/${lang}/compare`}>{f.links.compare}</Link>
+            <Link href={`/${lang}/pricing`}>{f.links.pricing}</Link>
+            <Link href={`/${lang}/demo`}>{f.links.demo}</Link>
+          </div>
+
+          <div className="footer-col">
+            <h4>{f.cols.resources}</h4>
+            <Link href={`/${lang}/tools/eosb-calculator`}>{f.links.eosb}</Link>
+            <Link href={`/${lang}/security`}>{f.links.security}</Link>
+            <Link href={`/${lang}/about`}>{f.links.about}</Link>
+            <Link href={`/${lang}/privacy`}>{f.links.privacy}</Link>
+            <Link href={`/${lang}/terms`}>{f.links.terms}</Link>
+          </div>
+        </div>
+
         <p className="copyright">{dict.footer.copyright}</p>
       </div>
     </footer>
