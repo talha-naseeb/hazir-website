@@ -10,8 +10,17 @@ export default function Hero({ dict, lang }: HeroProps) {
   const hero = dict.hero;
   return (
     <section className="hero">
-      {/* Saudi skyline — Kingdom Centre, Al Faisaliah, domes/minarets */}
-      <img className="hero-skyline" src="/brand/email-skyline.png" alt="" aria-hidden="true" />
+      {/* AI Riyadh skyline photo — Kingdom Centre, Al Faisaliah, mosque (approved 2026-12-29) */}
+      <img
+        className="hero-skyline"
+        src="/brand/riyadh-skyline-1280.webp"
+        srcSet="/brand/riyadh-skyline-768.webp 768w, /brand/riyadh-skyline-1280.webp 1280w, /brand/riyadh-skyline-1920.webp 1920w"
+        sizes="100vw"
+        alt=""
+        aria-hidden="true"
+        fetchPriority="high"
+      />
+      <div className="hero-overlay" aria-hidden="true" />
       <div className="wrap">
         <div>
           <span className="hero-badge">{hero.badge}</span>
