@@ -81,7 +81,7 @@ export default async function FeaturesPage({
         </div>
       </section>
 
-      <Features dict={dict} pages={pages} lang={lang} />
+      <Features dict={dict} pages={pages} lang={lang} hideHeading />
       <MobileShowcase lang={lang} />
       <HowItWorks dict={dict} />
       <CtaBanner pages={pages} lang={lang} />

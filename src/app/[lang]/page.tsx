@@ -6,7 +6,7 @@ import {
   type Locale,
 } from '@/i18n/get-dictionary';
 import Hero from '@/components/Hero';
-import MobileShowcase from '@/components/MobileShowcase';
+import MotionSections from '@/components/MotionSections';
 import Features from '@/components/Features';
 import HowItWorks from '@/components/HowItWorks';
 import CtaBanner from '@/components/CtaBanner';
@@ -24,8 +24,8 @@ export default async function LangPage({
   return (
     <>
       <Hero dict={dict} lang={lang} />
+      <MotionSections lang={lang} />
       <Features dict={dict} pages={pages} lang={lang} />
-      <MobileShowcase lang={lang} />
       <HowItWorks dict={dict} />
       <CtaBanner pages={pages} lang={lang} />
     </>

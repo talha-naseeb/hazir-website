@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { Dictionary, Locale } from '@/i18n/get-dictionary';
+import HeroLiveDashboard from './HeroLiveDashboard';
 
 interface HeroProps {
   dict: Dictionary;
@@ -44,28 +45,7 @@ export default function Hero({ dict, lang }: HeroProps) {
             ))}
           </div>
         </div>
-        <div className="mock" role="img" aria-label={hero.mock.ariaLabel}>
-          <div className="mock-head">
-            <strong>{hero.mock.heading}</strong>
-            <span className="pill">{hero.mock.live}</span>
-          </div>
-          <div className="mock-stats">
-            {hero.mock.stats.map((stat) => (
-              <div className="mock-stat" key={stat.label}>
-                <b>{stat.value}</b>
-                <span>{stat.label}</span>
-              </div>
-            ))}
-          </div>
-          {hero.mock.rows.map((row) => (
-            <div className="mock-row" key={row.text}>
-              <span className={row.sand ? 'avatar sand' : 'avatar'}>{row.initials}</span>
-              {row.text}
-              <span className="ok">{row.status}</span>
-              <span className="time">{row.time}</span>
-            </div>
-          ))}
-        </div>
+        <HeroLiveDashboard lang={lang} />
       </div>
     </section>
   );

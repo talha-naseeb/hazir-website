@@ -10,16 +10,15 @@ interface FeaturesProps {
   dict: Dictionary;
   pages: PagesDictionary;
   lang: Locale;
+  hideHeading?: boolean;
 }
 
-export default function Features({ dict, pages, lang }: FeaturesProps) {
+export default function Features({ dict, pages, lang, hideHeading }: FeaturesProps) {
   const features = dict.features;
   return (
     <section className="section white" id="features">
       <div className="wrap">
-        <p className="kicker">{features.kicker}</p>
-        <h2>{features.title}</h2>
-        <p className="sub">{features.sub}</p>
+        {!hideHeading && (<><p className="kicker">{features.kicker}</p><h2>{features.title}</h2><p className="sub">{features.sub}</p></>)}
         <div className="features">
           {features.items.map((item, idx) => {
             const slug = featureSlugs[idx];

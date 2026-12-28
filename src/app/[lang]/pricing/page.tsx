@@ -44,7 +44,7 @@ export default async function PricingPage({
         </div>
       </section>
 
-      <Pricing dict={dict} lang={lang} />
+      <Pricing dict={dict} lang={lang} hideHeading />
 
       <section className="section sand">
         <div className="wrap">
