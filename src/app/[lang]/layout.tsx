@@ -36,7 +36,7 @@ export async function generateMetadata({
     openGraph: {
       title: dict.meta.title,
       description: dict.meta.description,
-      images: ['/brand/shiftly-logo-full.png'],
+      images: ['/brand/hazir-logo-navy.png'],
     },
   };
 }

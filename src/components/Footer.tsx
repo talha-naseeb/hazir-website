@@ -20,7 +20,7 @@ export default function Footer({ dict, pages, lang }: FooterProps) {
           <div className="footer-brand">
             <Link className="logo" href={`/${lang}`}>
               <img
-                src="/brand/shiftly-icon.png"
+                src="/brand/hazir-icon.png"
                 alt=""
                 width={36}
                 height={36}

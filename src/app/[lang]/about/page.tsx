@@ -39,7 +39,7 @@ export default async function AboutPage({
           <div style={{ display: 'flex', justifyContent: 'center' }}>
             <div className="brand-lockup-card">
               <img
-                src="/brand/shiftly-logo-full.png"
+                src="/brand/hazir-logo-full.png"
                 alt="Hazir — Smart Attendance"
                 className="brand-lockup-img"
               />

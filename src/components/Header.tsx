@@ -34,7 +34,7 @@ export default function Header({ dict, pages, lang }: HeaderProps) {
       <div className="wrap">
         <Link className="logo" href={`/${lang}`} onClick={close}>
           <img
-            src="/brand/shiftly-icon.png"
+            src="/brand/hazir-icon.png"
             alt=""
             width={34}
             height={34}
