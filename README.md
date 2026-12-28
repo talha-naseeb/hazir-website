@@ -1,3 +1,5 @@
+![Hazir](public/brand/hazir-logo-navy.png)
+
 # Hazir marketing website — Next.js
 
 Next.js (App Router) + TypeScript port of the static site in `../website`.

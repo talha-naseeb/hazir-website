@@ -31,9 +31,36 @@ export async function generateMetadata({
   if (!isLocale(lang)) return {};
   const dict = getDictionary(lang);
   return {
+    metadataBase: new URL('https://hazir.online'),
     title: dict.meta.title,
     description: dict.meta.description,
+    applicationName: 'Hazir',
+    manifest: '/manifest.webmanifest',
+    icons: {
+      icon: [
+        { url: '/brand/icon-192.png', sizes: '192x192', type: 'image/png' },
+        { url: '/brand/icon-512.png', sizes: '512x512', type: 'image/png' },
+      ],
+      apple: [{ url: '/apple-icon.png', sizes: '1024x1024', type: 'image/png' }],
+    },
     openGraph: {
+      type: 'website',
+      siteName: 'Hazir',
+      locale: lang === 'ar' ? 'ar_SA' : 'en_US',
+      url: `https://hazir.online/${lang}`,
+      title: dict.meta.title,
+      description: dict.meta.description,
+      images: [
+        {
+          url: '/brand/hazir-logo-navy.png',
+          width: 1024,
+          height: 512,
+          alt: 'Hazir — Smart Attendance',
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
       title: dict.meta.title,
       description: dict.meta.description,
       images: ['/brand/hazir-logo-navy.png'],
@@ -64,6 +91,31 @@ export default async function LangLayout({
         />
       </head>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@graph': [
+                {
+                  '@type': 'Organization',
+                  '@id': 'https://hazir.online/#organization',
+                  name: 'Hazir',
+                  url: 'https://hazir.online',
+                  logo: 'https://hazir.online/brand/hazir-logo-navy.png',
+                  image: 'https://hazir.online/brand/hazir-icon.png',
+                },
+                {
+                  '@type': 'WebSite',
+                  '@id': 'https://hazir.online/#website',
+                  name: 'Hazir',
+                  url: 'https://hazir.online',
+                  publisher: { '@id': 'https://hazir.online/#organization' },
+                },
+              ],
+            }),
+          }}
+        />
         <SmoothScrollProvider>
           <RippleProvider />
           <ArcticRippleField isRtl={lang === 'ar'} />
