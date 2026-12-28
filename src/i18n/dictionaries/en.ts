@@ -4,9 +4,9 @@
 
 export const en = {
   meta: {
-    title: 'Shiftly — Attendance, Leave & Payroll for Teams in the Gulf',
+    title: 'Hazir — Attendance, Leave & Payroll for Teams in the Gulf',
     description:
-      'Shiftly is the bilingual (English/Arabic) HR platform for attendance, leave, payroll and employee self-service — built for companies across Saudi Arabia and the Gulf.',
+      'Hazir is the bilingual (English/Arabic) HR platform for attendance, leave, payroll and employee self-service — built for companies across Saudi Arabia and the Gulf.',
   },
   nav: {
     ariaLabel: 'Main',
@@ -22,7 +22,7 @@ export const en = {
     titlePre: 'Attendance, leave & payroll — ',
     titleAccent: 'one calm workspace',
     titlePost: ' for your whole company.',
-    lede: 'Shiftly gives your team a mobile app for punching in, requesting leave and viewing payslips, and gives HR one panel for everything else — branches, shifts, approvals, documents and WPS-ready payroll.',
+    lede: 'Hazir gives your team a mobile app for punching in, requesting leave and viewing payslips, and gives HR one panel for everything else — branches, shifts, approvals, documents and WPS-ready payroll.',
     ctaDemo: 'Book a live demo',
     ctaFeatures: 'Explore features',
     points: [
@@ -31,7 +31,7 @@ export const en = {
       'Set up in days, not months',
     ],
     mock: {
-      ariaLabel: "Preview of the Shiftly admin dashboard showing today's attendance",
+      ariaLabel: "Preview of the Hazir admin dashboard showing today's attendance",
       heading: 'Today at Riyadh HQ',
       live: 'Live',
       stats: [
@@ -160,7 +160,7 @@ export const en = {
   },
   demo: {
     kicker: 'Book a demo',
-    title: 'See Shiftly with your own team in mind',
+    title: 'See Hazir with your own team in mind',
     sub: "Tell us a little about your company and we'll arrange a short live demo — panel, app, payroll and all — at a time that suits you (Asia/Riyadh friendly hours).",
     points: ['No commitment', 'English or Arabic', '30 minutes'],
     form: {
@@ -187,7 +187,7 @@ export const en = {
     langLabel: 'العربية',
     clientLogin: 'Client login',
     getApp: 'Get the app',
-    copyright: '© 2026 Shiftly. Attendance, leave & payroll for teams in the Gulf.',
+    copyright: '© 2026 Hazir. Attendance, leave & payroll for teams in the Gulf.',
   },
 };
 

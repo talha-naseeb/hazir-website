@@ -40,7 +40,7 @@ export default async function AboutPage({
             <div className="brand-lockup-card">
               <img
                 src="/brand/shiftly-logo-full.png"
-                alt="Shiftly — Smart Attendance"
+                alt="Hazir — Smart Attendance"
                 className="brand-lockup-img"
               />
             </div>

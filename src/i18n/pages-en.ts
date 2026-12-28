@@ -1,4 +1,4 @@
-// Multi-page English copy for Shiftly marketing site.
+// Multi-page English copy for Hazir marketing site.
 // All new routes under /[lang]/... pull their content from here.
 // pages-ar.ts must conform to PagesDictionary (typeof pagesEn).
 
@@ -44,7 +44,7 @@ export const pagesEn = {
     resourceItems: [
       { href: '/tools/eosb-calculator', title: 'Saudi EOSB Calculator', desc: 'Free End-of-Service gratuity calculator (Articles 84–85)' },
       { href: '/security', title: 'Security & Compliance', desc: 'Tenant isolation, device signing & SSO' },
-      { href: '/about', title: 'About Shiftly', desc: 'Why we built a calm HR workspace for the Gulf' },
+      { href: '/about', title: 'About Hazir', desc: 'Why we built a calm HR workspace for the Gulf' },
     ],
   },
   footer: {
@@ -67,7 +67,7 @@ export const pagesEn = {
       pricing: 'Pricing & plans',
       eosb: 'Saudi EOSB calculator',
       security: 'Security & privacy',
-      about: 'About Shiftly',
+      about: 'About Hazir',
       demo: 'Book a live demo',
       privacy: 'Privacy policy',
       terms: 'Terms of service',
@@ -118,9 +118,9 @@ export const pagesEn = {
     },
   },
   homeExtras: {
-    compareKicker: 'Why teams switch to Shiftly',
+    compareKicker: 'Why teams switch to Hazir',
     compareTitle: 'Built for Gulf realities — without enterprise bloat',
-    compareSub: 'Legacy biometric clocks break on remote sites, spreadsheets fail at payroll, and heavy ERPs take months to deploy. Shiftly gives you verified attendance, WPS payroll, and bilingual self-service in days.',
+    compareSub: 'Legacy biometric clocks break on remote sites, spreadsheets fail at payroll, and heavy ERPs take months to deploy. Hazir gives you verified attendance, WPS payroll, and bilingual self-service in days.',
     compareCta: 'See full HR platform comparison',
     compareCards: [
       {
@@ -147,15 +147,15 @@ export const pagesEn = {
     },
   },
   featuresIndex: {
-    metaTitle: 'Platform Features — Shiftly HR for Saudi Arabia & the Gulf',
-    metaDesc: 'Explore Shiftly modules: device-verified offline attendance, leave approvals, Saudi WPS payroll, document expiry alerts, AI HR copilot, and native EN/AR mobile app.',
-    kicker: 'The Shiftly Platform',
+    metaTitle: 'Platform Features — Hazir HR for Saudi Arabia & the Gulf',
+    metaDesc: 'Explore Hazir modules: device-verified offline attendance, leave approvals, Saudi WPS payroll, document expiry alerts, AI HR copilot, and native EN/AR mobile app.',
+    kicker: 'The Hazir Platform',
     title: 'One calm workspace for HR. One simple app for every employee.',
     sub: 'Every module shares the same live employee record — so a shift change, an approved leave, or an approved claim updates payroll automatically without double entry.',
     dualTitle: 'Two focused experiences, one source of truth',
     adminCard: {
       badge: 'For HR & Branch Managers',
-      title: 'The Shiftly Admin Panel',
+      title: 'The Hazir Admin Panel',
       points: [
         'Live attendance board across unlimited branches',
         'Multi-step approval queues with audit trail',
@@ -165,7 +165,7 @@ export const pagesEn = {
     },
     mobileCard: {
       badge: 'For Every Employee (iOS & Android)',
-      title: 'The Shiftly Mobile App',
+      title: 'The Hazir Mobile App',
       points: [
         'One-tap GPS & device-verified punch in/out (works offline)',
         'Submit leave requests, track balances & public holidays',
@@ -176,7 +176,7 @@ export const pagesEn = {
   },
   featureDetails: {
     attendance: {
-      metaTitle: 'Verified Attendance & Shifts — Shiftly',
+      metaTitle: 'Verified Attendance & Shifts — Hazir',
       metaDesc: 'Tamper-resistant GPS and device-signed attendance with replay protection, shift windows, and offline sync for Saudi & Gulf teams.',
       icon: '◎',
       kicker: 'Verified Attendance',
@@ -204,7 +204,7 @@ export const pagesEn = {
       ],
     },
     leave: {
-      metaTitle: 'Leave & Approvals — Shiftly',
+      metaTitle: 'Leave & Approvals — Hazir',
       metaDesc: 'Employee leave requests, 1-step or Manager-then-HR approvals, automatic balances, and Gulf public holidays in English & Arabic.',
       icon: '☰',
       kicker: 'Leave & Approvals',
@@ -225,14 +225,14 @@ export const pagesEn = {
         { label: 'Eid Al-Fitr Public Holiday', value: 'Auto-excluded from balance', status: 'Active' },
       ],
       workflow: [
-        'Employee selects leave type and dates in the Shiftly app.',
+        'Employee selects leave type and dates in the Hazir app.',
         'System checks available balance and excludes public holidays automatically.',
         'Approvers receive an instant notification and approve in one click.',
         'Approved leave updates the attendance board and payroll run automatically.',
       ],
     },
     payroll: {
-      metaTitle: 'Payroll & Saudi WPS Export — Shiftly',
+      metaTitle: 'Payroll & Saudi WPS Export — Hazir',
       metaDesc: 'Run monthly Gulf payroll with allowances, deductions, claims, Saudi bank WPS export files, and instant employee mobile payslips.',
       icon: '﷼',
       kicker: 'Payroll & WPS',
@@ -241,7 +241,7 @@ export const pagesEn = {
       highlights: [
         { title: 'Saudi WPS file export', text: 'Generate clean Wage Protection System (WPS) files formatted for Saudi banks to stay compliant and pay on time.' },
         { title: 'Allowances, deductions & claims', text: 'Handle housing, transport, GOSI deductions, late penalties, overtime, and approved employee reimbursements in one ledger.' },
-        { title: 'Instant mobile payslips', text: 'As soon as HR locks the monthly run, every employee receives a clear English/Arabic payslip inside their Shiftly app.' },
+        { title: 'Instant mobile payslips', text: 'As soon as HR locks the monthly run, every employee receives a clear English/Arabic payslip inside their Hazir app.' },
         { title: 'Multi-branch cost breakdown', text: 'Review payroll totals by branch, department, or entity before releasing bank files.' },
       ],
       mockTitle: 'Monthly Payroll Run · SAR',
@@ -260,7 +260,7 @@ export const pagesEn = {
       ],
     },
     documents: {
-      metaTitle: 'Documents & Expiry Alerts — Shiftly',
+      metaTitle: 'Documents & Expiry Alerts — Hazir',
       metaDesc: 'Store employee contracts, Iqamas, national IDs, passports, and certificates with automated 60, 30, 7, and 1-day expiry alerts.',
       icon: '▤',
       kicker: 'Documents & Expiry Alerts',
@@ -282,25 +282,25 @@ export const pagesEn = {
       ],
       workflow: [
         'Upload contracts, IDs, Iqamas, and certificates directly to each employee profile.',
-        'Set expiry dates once — Shiftly tracks every deadline automatically.',
+        'Set expiry dates once — Hazir tracks every deadline automatically.',
         'HR receives scheduled alerts at 60, 30, 7, and 1 day remaining.',
         'Upload the renewed file to clear the alert and keep an audit history.',
       ],
     },
     'ai-copilot': {
-      metaTitle: 'AI HR Copilot — Shiftly',
+      metaTitle: 'AI HR Copilot — Hazir',
       metaDesc: 'Ask plain-language questions about your live HR data — headcount, attendance, leave, and pending approvals — in English or Arabic.',
       icon: '✦',
       kicker: 'AI HR Copilot',
       title: 'Ask your HR data anything, in English or Arabic',
-      lede: 'Skip building pivot tables for everyday leadership questions. Shiftly’s built-in AI copilot answers headcount, attendance, leave, and approval questions directly from your live workspace in seconds.',
+      lede: 'Skip building pivot tables for everyday leadership questions. Hazir’s built-in AI copilot answers headcount, attendance, leave, and approval questions directly from your live workspace in seconds.',
       highlights: [
         { title: 'Plain-language HR answers', text: 'Ask “Who is on leave in Jeddah this week?”, “How many late punches happened in Branch 2?”, or “Which Iqamas expire next month?”' },
         { title: 'Works in English & Arabic', text: 'Query in whichever language your HR lead or CEO prefers and receive clean, structured answers.' },
         { title: 'Role & tenant scoped', text: 'The copilot only sees data inside your company workspace and respects the signed-in manager’s role permissions.' },
         { title: 'Built for daily speed', text: 'Turn 20-minute spreadsheet lookups into 5-second answers during management meetings.' },
       ],
-      mockTitle: 'Shiftly AI Copilot Preview',
+      mockTitle: 'Hazir AI Copilot Preview',
       mockPill: 'Live Workspace',
       mockRows: [
         { label: 'Prompt: "Who is on leave today?"', value: '6 employees across Riyadh & Jeddah', status: '0.8s' },
@@ -309,19 +309,19 @@ export const pagesEn = {
         { label: 'Prompt: "Branch attendance rate?"', value: '96.4% on-time across 4 branches', status: '0.7s' },
       ],
       workflow: [
-        'Open the AI Copilot right inside your Shiftly admin panel.',
+        'Open the AI Copilot right inside your Hazir admin panel.',
         'Type a question in plain English or Arabic.',
-        'Shiftly queries your live, permission-scoped company records.',
+        'Hazir queries your live, permission-scoped company records.',
         'Get instant summaries ready to act on or share with leadership.',
       ],
     },
     bilingual: {
-      metaTitle: 'Bilingual EN/AR RTL & Mobile App — Shiftly',
+      metaTitle: 'Bilingual EN/AR RTL & Mobile App — Hazir',
       metaDesc: 'Native English and Arabic right-to-left HR admin panel and employee mobile app built from day one for Gulf workforces.',
       icon: 'ع',
       kicker: 'Bilingual & Mobile App',
       title: 'True English & Arabic RTL — not an afterthought translation',
-      lede: 'Gulf teams are naturally multicultural. Shiftly is designed from day one so Arabic-speaking and English-speaking employees, managers, and HR admins work effortlessly in the same workspace.',
+      lede: 'Gulf teams are naturally multicultural. Hazir is designed from day one so Arabic-speaking and English-speaking employees, managers, and HR admins work effortlessly in the same workspace.',
       highlights: [
         { title: 'True RTL layout mirroring', text: 'Tables, navigation, forms, calendars, and payslips mirror cleanly in Arabic with crisp Tajawal typography.' },
         { title: 'Per-user language preference', text: 'HR can manage payroll in English while branch staff punch in and request leave in Arabic — or vice versa.' },
@@ -345,11 +345,11 @@ export const pagesEn = {
     },
   },
   solutions: {
-    metaTitle: 'HR Solutions by Team & Region — Shiftly',
-    metaDesc: 'How multi-branch retail, field & construction teams, and growing Saudi & Gulf SMEs run attendance, leave, and WPS payroll on Shiftly.',
+    metaTitle: 'HR Solutions by Team & Region — Hazir',
+    metaDesc: 'How multi-branch retail, field & construction teams, and growing Saudi & Gulf SMEs run attendance, leave, and WPS payroll on Hazir.',
     kicker: 'Solutions',
     title: 'Tailored for how Gulf teams actually work',
-    sub: 'Whether your team sits in one Riyadh office, rotates across 15 retail branches, or works on remote sites with patchy connectivity, Shiftly adapts without custom engineering.',
+    sub: 'Whether your team sits in one Riyadh office, rotates across 15 retail branches, or works on remote sites with patchy connectivity, Hazir adapts without custom engineering.',
     cards: [
       {
         badge: 'Retail, F&B & Clinics',
@@ -378,7 +378,7 @@ export const pagesEn = {
     ],
   },
   pricingPage: {
-    metaTitle: 'Pricing & Plans — Shiftly HR Platform',
+    metaTitle: 'Pricing & Plans — Hazir HR Platform',
     metaDesc: 'Simple seat-based HR plans for Gulf teams: Business Starter, Business Growth, and Enterprise. Mobile app, bilingual EN/AR, and unlimited branches included.',
     matrixKicker: 'Full Comparison',
     matrixTitle: 'Compare what’s included in every plan',
@@ -421,14 +421,14 @@ export const pagesEn = {
     ],
   },
   compare: {
-    metaTitle: 'Compare Shiftly vs. Other HR Apps (Jisr, Bayzat, ZenHR, Spreadsheets)',
-    metaDesc: 'An honest side-by-side comparison of Shiftly against GCC HR platforms (Jisr, Bayzat, ZenHR, palm.hr), spreadsheets, and biometric hardware.',
+    metaTitle: 'Compare Hazir vs. Other HR Apps (Jisr, Bayzat, ZenHR, Spreadsheets)',
+    metaDesc: 'An honest side-by-side comparison of Hazir against GCC HR platforms (Jisr, Bayzat, ZenHR, palm.hr), spreadsheets, and biometric hardware.',
     kicker: 'HR Platform Comparison',
-    title: 'How Shiftly compares to other HR apps in the Gulf',
-    sub: 'Choosing HR software shouldn’t require decoding sales decks. Here is a transparent look at where Shiftly shines versus legacy spreadsheets, biometric clocks, and other GCC HR platforms.',
+    title: 'How Hazir compares to other HR apps in the Gulf',
+    sub: 'Choosing HR software shouldn’t require decoding sales decks. Here is a transparent look at where Hazir shines versus legacy spreadsheets, biometric clocks, and other GCC HR platforms.',
     tableHeaders: {
       criteria: 'Capability / Factor',
-      shiftly: 'Shiftly',
+      shiftly: 'Hazir',
       jisr: 'Jisr',
       bayzat: 'Bayzat',
       zenhr: 'ZenHR / palm.hr',
@@ -508,7 +508,7 @@ export const pagesEn = {
         spreadsheets: 'Very early teams under 5 people',
       },
     ],
-    whenTitle: 'Choose Shiftly when you want…',
+    whenTitle: 'Choose Hazir when you want…',
     whenPoints: [
       { title: 'Tamper-proof mobile attendance', text: 'Your teams work across branches, offices, or remote sites and you need device-signed, offline-capable punches without buying biometric terminals.' },
       { title: 'Fast rollout without ERP fatigue', text: 'You want HR, managers, and employees live in days with a calm bilingual interface — not a 6-month consulting project.' },
@@ -517,8 +517,8 @@ export const pagesEn = {
     disclaimer: 'Competitor capabilities are summarized from publicly available product documentation and may vary by plan or region. Let us know if anything needs updating.',
   },
   eosb: {
-    metaTitle: 'Free Saudi End-of-Service (EOSB) Calculator — Shiftly',
-    metaDesc: 'Calculate Saudi Labor Law End-of-Service Benefits (Articles 84 & 85) accurately in SAR for termination or resignation. Bilingual English & Arabic tool by Shiftly.',
+    metaTitle: 'Free Saudi End-of-Service (EOSB) Calculator — Hazir',
+    metaDesc: 'Calculate Saudi Labor Law End-of-Service Benefits (Articles 84 & 85) accurately in SAR for termination or resignation. Bilingual English & Arabic tool by Hazir.',
     kicker: 'Free Saudi HR Tool',
     title: 'Saudi End-of-Service Benefits (EOSB) Calculator',
     sub: 'Estimate statutory gratuity under Saudi Labor Law (Articles 84 & 85) in seconds. Supports both employer termination and employee resignation tiers.',
@@ -551,15 +551,15 @@ export const pagesEn = {
       afterFive: 'After 5 years (1.0 month / year)',
       disclaimer: 'For estimation and planning purposes under Saudi Labor Law Articles 84–85. Always verify final settlement against your employment contract and current MHRSD regulations.',
       ctaTitle: 'Run monthly payroll & settlements without spreadsheets',
-      ctaSub: 'Shiftly keeps attendance, leave balances, claims, and Saudi WPS payroll in one calm bilingual workspace.',
+      ctaSub: 'Hazir keeps attendance, leave balances, claims, and Saudi WPS payroll in one calm bilingual workspace.',
     },
   },
   security: {
-    metaTitle: 'Security, Privacy & Data Integrity — Shiftly',
-    metaDesc: 'How Shiftly protects your company HR data: strict tenant isolation, device-signed attendance with replay protection, role-based access, and SSO.',
+    metaTitle: 'Security, Privacy & Data Integrity — Hazir',
+    metaDesc: 'How Hazir protects your company HR data: strict tenant isolation, device-signed attendance with replay protection, role-based access, and SSO.',
     kicker: 'Security & Trust',
     title: 'Your company’s HR data belongs strictly to you',
-    sub: 'HR records, payroll ledgers, and employee IDs are among your most sensitive assets. Shiftly is architected around strict separation, cryptographic attendance integrity, and least-privilege access.',
+    sub: 'HR records, payroll ledgers, and employee IDs are among your most sensitive assets. Hazir is architected around strict separation, cryptographic attendance integrity, and least-privilege access.',
     pillars: [
       {
         icon: '⛨',
@@ -584,11 +584,11 @@ export const pagesEn = {
     ],
   },
   about: {
-    metaTitle: 'About Shiftly — Bilingual HR Platform for the Gulf',
-    metaDesc: 'Shiftly builds calm, reliable, bilingual English & Arabic HR software for attendance, leave, documents, and WPS payroll across Saudi Arabia and the GCC.',
-    kicker: 'About Shiftly',
+    metaTitle: 'About Hazir — Bilingual HR Platform for the Gulf',
+    metaDesc: 'Hazir builds calm, reliable, bilingual English & Arabic HR software for attendance, leave, documents, and WPS payroll across Saudi Arabia and the GCC.',
+    kicker: 'About Hazir',
     title: 'Calm HR software built for the pace of Gulf businesses',
-    sub: 'We built Shiftly because too many companies in Saudi Arabia and the Gulf were stuck choosing between messy spreadsheets and bloated enterprise ERPs that take months to configure and employees hate using.',
+    sub: 'We built Hazir because too many companies in Saudi Arabia and the Gulf were stuck choosing between messy spreadsheets and bloated enterprise ERPs that take months to configure and employees hate using.',
     values: [
       { title: 'Bilingual from line one', text: 'English and Arabic RTL are equal citizens in every screen, payslip, and mobile flow — never bolted on later.' },
       { title: 'Built for real-world sites', text: 'From Riyadh offices to warehouses and field sites with spotty connectivity, attendance works reliably everywhere.' },
@@ -596,30 +596,30 @@ export const pagesEn = {
     ],
   },
   demoPage: {
-    metaTitle: 'Book a Live Demo — Shiftly',
-    metaDesc: 'Schedule a 30-minute bilingual live demo of Shiftly: admin panel, employee mobile app, verified attendance, leave approvals, and Saudi WPS payroll.',
+    metaTitle: 'Book a Live Demo — Hazir',
+    metaDesc: 'Schedule a 30-minute bilingual live demo of Hazir: admin panel, employee mobile app, verified attendance, leave approvals, and Saudi WPS payroll.',
     agendaTitle: 'What we cover in 30 minutes',
     agendaItems: [
-      'Live walkthrough of the Shiftly Admin Panel & Employee Mobile App (EN or AR)',
+      'Live walkthrough of the Hazir Admin Panel & Employee Mobile App (EN or AR)',
       'Your real branch structure, shift rules, and 1-step or 2-step leave approvals',
       'Monthly payroll run, claims, document expiry alerts, and Saudi WPS export',
       'Transparent seat-based pricing and a 1-week rollout plan for your team',
     ],
   },
   legal: {
-    privacyMetaTitle: 'Privacy Policy — Shiftly',
-    termsMetaTitle: 'Terms of Service — Shiftly',
+    privacyMetaTitle: 'Privacy Policy — Hazir',
+    termsMetaTitle: 'Terms of Service — Hazir',
     updated: 'Last updated: 2026',
     privacyTitle: 'Privacy Policy',
     privacySections: [
-      { heading: '1. Data Ownership', body: 'Each customer organization owns its employee records, attendance logs, leave history, documents, and payroll data stored in Shiftly. We process data strictly to deliver the Shiftly service.' },
-      { heading: '2. Information We Collect', body: 'When you request a demo on this marketing website, we only collect the contact details you submit so our team can schedule your walkthrough. Within the Shiftly product, employee data is controlled by your organization’s HR administrator.' },
+      { heading: '1. Data Ownership', body: 'Each customer organization owns its employee records, attendance logs, leave history, documents, and payroll data stored in Hazir. We process data strictly to deliver the Hazir service.' },
+      { heading: '2. Information We Collect', body: 'When you request a demo on this marketing website, we only collect the contact details you submit so our team can schedule your walkthrough. Within the Hazir product, employee data is controlled by your organization’s HR administrator.' },
       { heading: '3. Isolation & Security', body: 'Customer workspaces are logically separated by company, branch, and role. Attendance punches use enrolled-device verification and location checks strictly according to your company’s configured policy.' },
       { heading: '4. Contact', body: 'For privacy questions or data requests, reach out through our Book a Demo page and our team will respond during Asia/Riyadh business hours.' },
     ],
     termsTitle: 'Terms of Service',
     termsSections: [
-      { heading: '1. Service Scope', body: 'Shiftly provides cloud-based HR administration software and an employee mobile application for attendance, leave, documents, and payroll workflows under an agreed subscription plan.' },
+      { heading: '1. Service Scope', body: 'Hazir provides cloud-based HR administration software and an employee mobile application for attendance, leave, documents, and payroll workflows under an agreed subscription plan.' },
       { heading: '2. Customer Responsibilities', body: 'Organizations are responsible for configuring labor-law policies, verifying final payroll and WPS submissions before bank transfer, and managing authorized HR administrator accounts.' },
       { heading: '3. Free Tools & Estimators', body: 'Calculators and comparison tables on this marketing site (including the Saudi EOSB Calculator) are provided for informational and planning purposes and do not constitute formal legal advice.' },
       { heading: '4. Support & Availability', body: 'Onboarding and support are provided in English and Arabic during Riyadh-friendly business hours, with priority SLAs available on Enterprise plans.' },

@@ -22,17 +22,17 @@ const COPY = {
     phones: [
       {
         src: '/screenshots/mobile-approvals-dark.png',
-        alt: 'Shiftly Mobile App — Manager Approvals in Dark Mode',
+        alt: 'Hazir Mobile App — Manager Approvals in Dark Mode',
         label: 'One-tap Approvals',
       },
       {
         src: '/screenshots/mobile-dashboard-light.png',
-        alt: 'Shiftly Mobile App — Employee Dashboard in Light Mode',
+        alt: 'Hazir Mobile App — Employee Dashboard in Light Mode',
         label: 'Live Dashboard',
       },
       {
         src: '/screenshots/mobile-dashboard-dark.png',
-        alt: 'Shiftly Mobile App — Employee Dashboard in Dark Mode',
+        alt: 'Hazir Mobile App — Employee Dashboard in Dark Mode',
         label: 'Dark Mode & RTL',
       },
     ],
