@@ -34,6 +34,22 @@ export default function SmoothScrollProvider({
 
     lenis.on('scroll', ScrollTrigger.update);
 
+    // Smooth anchor navigation through Lenis (sticky-header offset).
+    const onAnchorClick = (e: MouseEvent) => {
+      const a = (e.target as HTMLElement).closest<HTMLAnchorElement>(
+        'a[href^="#"]'
+      );
+      if (!a) return;
+      const id = a.getAttribute('href')?.slice(1);
+      if (!id) return;
+      const target = document.getElementById(id);
+      if (!target) return;
+      e.preventDefault();
+      lenis.scrollTo(target, { offset: -84, duration: 1.1 });
+      history.replaceState(null, '', `#${id}`);
+    };
+    document.addEventListener('click', onAnchorClick);
+
     const onTick = (time: number) => {
       lenis.raf(time * 1000);
     };
@@ -49,6 +65,7 @@ export default function SmoothScrollProvider({
     return () => {
       window.clearTimeout(refreshTimer);
       gsap.ticker.remove(onTick);
+      document.removeEventListener('click', onAnchorClick);
       lenis.off('scroll', ScrollTrigger.update);
       lenis.destroy();
       lenisRef.current = null;

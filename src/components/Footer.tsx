@@ -15,16 +15,23 @@ export default function Footer({ dict, pages, lang }: FooterProps) {
 
   return (
     <footer className="site-footer">
+      {/* Giant blurred ح watermark — same atmosphere treatment as the hero */}
+      <img
+        className="footer-watermark"
+        src="/brand/hazir-mark-transparent.png"
+        alt=""
+        aria-hidden="true"
+      />
       <div className="wrap">
         <div className="footer-grid">
           <div className="footer-brand">
             <Link className="logo" href={`/${lang}`}>
               <img
-                src="/brand/hazir-icon.png"
+                src="/brand/hazir-mark-transparent.png"
                 alt=""
-                width={36}
-                height={36}
-                className="logo-img"
+                width={18}
+                height={21}
+                className="logo-mark"
               />
               {BRAND_NAME}
             </Link>

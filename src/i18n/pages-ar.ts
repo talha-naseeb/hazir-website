@@ -552,7 +552,7 @@ export const pagesAr: PagesDictionary = {
         text: 'تُوقّع البصمات بجهاز الموظف المسجّل مع حماية ضد إعادة الإرسال لمنع الطلبات المزيفة ومشاركة الحسابات والتلاعب بتوقيت العمل دون اتصال.',
       },
       {
-        icon: '🔑',
+        icon: 'key',
         title: 'تسجيل دخول موحد (Google و Microsoft)',
         text: 'تدعم خطة المؤسسات الدخول الموحد عبر Google Workspace وMicrosoft Entra ID لإدارة الصلاحيات مركزياً.',
       },

@@ -79,7 +79,7 @@ export default function EosbCalculator({ pages, lang }: EosbCalculatorProps) {
           />
         </label>
 
-        <div className="grid-3" style={{ gap: 12 }}>
+        <div className="grid-3 calc-service-grid">
           <label>
             {e.form.yearsLabel}
             <input

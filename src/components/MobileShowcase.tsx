@@ -45,17 +45,17 @@ const COPY = {
     phones: [
       {
         src: '/screenshots/mobile-approvals-dark.png',
-        alt: 'تطبيق شيفتلي — شاشة الموافقات بالوضع الداكن',
+        alt: 'تطبيق حاضر — شاشة الموافقات بالوضع الداكن',
         label: 'موافقات فورية',
       },
       {
         src: '/screenshots/mobile-dashboard-light.png',
-        alt: 'تطبيق شيفتلي — لوحة الموظف بالوضع الفاتح',
+        alt: 'تطبيق حاضر — لوحة الموظف بالوضع الفاتح',
         label: 'لوحة التحكم المباشرة',
       },
       {
         src: '/screenshots/mobile-dashboard-dark.png',
-        alt: 'تطبيق شيفتلي — لوحة الموظف بالوضع الداكن',
+        alt: 'تطبيق حاضر — لوحة الموظف بالوضع الداكن',
         label: 'الوضع الداكن والعربية',
       },
     ],

@@ -9,6 +9,7 @@ import {
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SmoothScrollProvider from '@/components/SmoothScrollProvider';
+import RevealProvider from '@/components/RevealProvider';
 import RippleProvider from '@/components/RippleProvider';
 import ArcticRippleField from '@/components/ArcticRippleField';
 import Home3DCanvas from '@/components/Home3DCanvas';
@@ -118,6 +119,7 @@ export default async function LangLayout({
         />
         <SmoothScrollProvider>
           <RippleProvider />
+          <RevealProvider />
           <ArcticRippleField isRtl={lang === 'ar'} />
           <Header dict={dict} pages={pages} lang={lang} />
           <main className="site-3d-shell">

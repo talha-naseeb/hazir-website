@@ -22,6 +22,13 @@ export default function Hero({ dict, lang }: HeroProps) {
         fetchPriority="high"
       />
       <div className="hero-overlay" aria-hidden="true" />
+      {/* Giant blurred ح watermark — atmosphere only, behind all content */}
+      <img
+        className="hero-watermark"
+        src="/brand/hazir-mark-transparent.png"
+        alt=""
+        aria-hidden="true"
+      />
       <div className="wrap">
         <div>
           <span className="hero-badge">{hero.badge}</span>

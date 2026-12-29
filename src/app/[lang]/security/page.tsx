@@ -3,6 +3,25 @@ import { notFound } from 'next/navigation';
 import { getPagesDictionary, isLocale, type Locale } from '@/i18n/get-dictionary';
 import CtaBanner from '@/components/CtaBanner';
 
+function KeyIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      focusable="false"
+    >
+      <circle cx="8" cy="15" r="4.5" />
+      <path d="m11.2 11.8 8.3-8.3" />
+      <path d="m16.5 6.5 3 3" />
+      <path d="m13.8 9.2 2.2 2.2" />
+    </svg>
+  );
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -43,7 +62,7 @@ export default async function SecurityPage({
             {sec.pillars.map((pillar) => (
               <article className="feature" key={pillar.title}>
                 <div className="icon" aria-hidden="true">
-                  {pillar.icon}
+                  {pillar.icon === 'key' ? <KeyIcon /> : pillar.icon}
                 </div>
                 <h3>{pillar.title}</h3>
                 <p>{pillar.text}</p>

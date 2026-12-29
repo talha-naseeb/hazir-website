@@ -572,7 +572,7 @@ export const pagesEn = {
         text: 'Punches are signed by the employee’s enrolled device with replay protection — defending against forged requests, shared accounts, and tampered offline timestamps.',
       },
       {
-        icon: '🔑',
+        icon: 'key',
         title: 'Enterprise SSO (Google & Microsoft)',
         text: 'Enterprise plans support single sign-on via Google Workspace and Microsoft Entra ID so IT can manage access centrally and revoke sessions instantly.',
       },
