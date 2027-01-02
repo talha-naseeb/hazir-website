@@ -27,6 +27,7 @@ export default function Header({ dict, pages, lang }: HeaderProps) {
     { href: `/${lang}/solutions`, label: pages.nav.solutions },
     { href: `/${lang}/compare`, label: pages.nav.compare },
     { href: `/${lang}/pricing`, label: pages.nav.pricing },
+    { href: `/${lang}/security`, label: pages.nav.security },
   ];
   const activeIndex = navLinks.findIndex((item) => pathname.startsWith(item.href));
 

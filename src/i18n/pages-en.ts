@@ -29,6 +29,7 @@ export const pagesEn = {
     solutions: 'Solutions',
     pricing: 'Pricing',
     compare: 'Compare',
+    security: 'Security',
     resources: 'Resources',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',
@@ -396,15 +397,15 @@ export const pagesEn = {
       { feature: 'AI HR Copilot', starter: '—', growth: 'Included', enterprise: 'Included' },
       { feature: 'Multi-branch reporting', starter: '—', growth: 'Included', enterprise: 'Included' },
       { feature: 'Custom approval policies & multi-entity', starter: '—', growth: '—', enterprise: 'Included' },
-      { feature: 'SSO (Google / Microsoft)', starter: '—', growth: '—', enterprise: 'Included' },
+      { feature: 'Enterprise SSO (Microsoft Entra ID)', starter: '—', growth: '—', enterprise: 'Included' },
       { feature: 'Priority onboarding & support', starter: 'Standard', growth: 'Standard', enterprise: 'Priority' },
     ],
     faqKicker: 'Questions',
     faqTitle: 'Pricing & onboarding FAQs',
     faqs: [
       {
-        q: 'Why is final pricing confirmed on the demo call?',
-        a: 'Plans scale cleanly by active seat count and optional enterprise policies. We confirm your exact SAR/USD quote during the 30-minute walkthrough so there are no surprise add-on fees.',
+        q: 'How do per-employee pricing and the 15-day pilot work?',
+        a: 'Indicative plans start at SAR 15/employee/month for Starter (up to 10 seats) and SAR 25/employee/month for Growth (11–50 seats), with custom volume tiers for 50–500+ staff. Every new company can pilot Hazir free for 15 days in one department before committing.',
       },
       {
         q: 'Do you charge extra per branch or for the mobile app?',
@@ -573,13 +574,42 @@ export const pagesEn = {
       },
       {
         icon: 'key',
-        title: 'Enterprise SSO (Google & Microsoft)',
-        text: 'Enterprise plans support single sign-on via Google Workspace and Microsoft Entra ID so IT can manage access centrally and revoke sessions instantly.',
+        title: 'Enterprise SSO (Microsoft Entra ID)',
+        text: 'Enterprise plans support single sign-on via Microsoft Entra ID so IT can manage access centrally and revoke sessions instantly.',
       },
       {
         icon: '✦',
         title: 'Permission-scoped AI Copilot',
         text: 'AI copilot queries run strictly within your company’s isolated data boundary and honor the logged-in user’s role — never leaking data across workspaces.',
+      },
+    ],
+    procurementKicker: 'Enterprise Procurement & Compliance',
+    procurementTitle: 'Straight answers for IT, Legal, and HR teams',
+    procurementSub: 'Before you move payroll or attendance onto any platform, your leadership and IT team need clear facts — not sales fluff.',
+    procurementItems: [
+      {
+        q: 'Where is our company data hosted & what about residency?',
+        a: 'Hazir runs on TLS-encrypted cloud compute and managed PostgreSQL (Neon) with strict logical workspace isolation. For Saudi Enterprise customers requiring in-kingdom residency or dedicated database instances, we offer dedicated regional deployment.',
+      },
+      {
+        q: 'How do backups and disaster recovery work?',
+        a: 'Managed PostgreSQL takes continuous point-in-time backups and encrypted daily snapshots. Our target recovery objectives are RPO 24 hours and RTO 4 hours, with schema migrations run forward-only.',
+      },
+      {
+        q: 'What are your support hours and SLA (Arabic & English)?',
+        a: 'Bilingual Arabic and English support is available Sunday–Thursday, 09:00–18:00 AST (Asia/Riyadh). Enterprise plans include priority escalation, dedicated onboarding, and contractual response SLAs.',
+      },
+      {
+        q: 'Do you provide a DPA and align with Saudi PDPL?',
+        a: 'Yes. We provide a standard Data Processing Agreement (DPA) on request. Data collection follows minimization principles, role-based least privilege, and append-only audit logs aligned with Saudi Personal Data Protection Law (PDPL) expectations.',
+      },
+      {
+        q: 'Can we export all of our data if we ever leave?',
+        a: 'Always. You can export Monthly Attendance, Leave Balances, Payroll Registers, Document Expiry lists, and Mudad WPS CSVs anytime directly from the Reports Center — and we provide a full workspace data export upon offboarding with zero lock-in.',
+      },
+      {
+        q: 'Can we verify Hazir in one department before an annual contract?',
+        a: 'Yes. Every prospect starts with a live 15-day pilot for one department or branch (including closed-track Android & iOS mobile app access), so you only commit after running a clean payroll and bank WPS file.',
       },
     ],
   },

@@ -19,6 +19,8 @@ const COPY = {
     title: 'Your entire HR desk in every employee’s pocket.',
     sub: 'Native English & Arabic RTL, Light & Dark modes, geo-verified clock-in, leave balances, and one-tap manager approvals — built for teams on the move.',
     cta: 'Explore Mobile & Bilingual',
+    availability:
+      'Employee mobile app available today via closed-track Google Play & iOS TestFlight for pilot teams — request instant access during your demo.',
     phones: [
       {
         src: '/screenshots/mobile-approvals-dark.png',
@@ -42,6 +44,8 @@ const COPY = {
     title: 'مكتب الموارد البشرية بالكامل في جيب كل موظف.',
     sub: 'دعم أصلي للعربية والإنجليزية، الوضع الفاتح والداكن، حضور موثّق بالموقع الجغرافي، أرصدة الإجازات، وموافقات فورية للمديرين بضغطة واحدة.',
     cta: 'استكشف التطبيق واللغة العربية',
+    availability:
+      'تطبيق الموظفين متاح اليوم لفرق التجربة عبر مسار Google Play المغلق وiOS TestFlight — اطلب رابط الوصول الفوري أثناء العرض.',
     phones: [
       {
         src: '/screenshots/mobile-approvals-dark.png',
@@ -187,6 +191,10 @@ export default function MobileShowcase({
             <figcaption>{t.phones[2].label}</figcaption>
           </figure>
         </div>
+
+        <p className="pricing-pilot-banner" style={{ marginTop: 20 }}>
+          {t.availability}
+        </p>
 
         {showCta ? (
           <div className="mobile-showcase-cta">

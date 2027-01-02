@@ -9,6 +9,7 @@ import Hero from '@/components/Hero';
 import MotionSections from '@/components/MotionSections';
 import Features from '@/components/Features';
 import HowItWorks from '@/components/HowItWorks';
+import Pricing from '@/components/Pricing';
 import CtaBanner from '@/components/CtaBanner';
 
 export default async function LangPage({
@@ -27,6 +28,7 @@ export default async function LangPage({
       <MotionSections lang={lang} />
       <Features dict={dict} pages={pages} lang={lang} />
       <HowItWorks dict={dict} />
+      <Pricing dict={dict} lang={lang} />
       <CtaBanner pages={pages} lang={lang} />
     </>
   );

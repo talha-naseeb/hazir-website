@@ -18,6 +18,11 @@ export default function Pricing({ dict, lang, hideHeading }: PricingProps) {
             <article className={plan.featured ? 'plan featured' : 'plan'} key={plan.name}>
               {plan.featured ? <span className="tag">{plan.tag}</span> : null}
               <h3>{plan.name}</h3>
+              <div className="plan-pricing">
+                <span className="plan-price">{plan.price}</span>
+                <span className="plan-unit">{plan.priceUnit}</span>
+              </div>
+              <p className="plan-pilot">{plan.pilotNote}</p>
               <p className="for">{plan.forWhom}</p>
               <ul>
                 {plan.features.map((feature) => (
@@ -30,6 +35,9 @@ export default function Pricing({ dict, lang, hideHeading }: PricingProps) {
             </article>
           ))}
         </div>
+        {pricing.pilotBanner && (
+          <p className="pricing-pilot-banner">{pricing.pilotBanner}</p>
+        )}
       </div>
     </section>
   );

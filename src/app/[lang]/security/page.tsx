@@ -72,6 +72,22 @@ export default async function SecurityPage({
         </div>
       </section>
 
+      <section className="section sand">
+        <div className="wrap">
+          <p className="kicker">{sec.procurementKicker}</p>
+          <h2>{sec.procurementTitle}</h2>
+          <p className="sub">{sec.procurementSub}</p>
+          <div className="faq-list" style={{ marginTop: 24 }}>
+            {sec.procurementItems.map((item) => (
+              <article className="faq-item" key={item.q}>
+                <h3>{item.q}</h3>
+                <p>{item.a}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <CtaBanner pages={pages} lang={lang} />
     </>
   );
